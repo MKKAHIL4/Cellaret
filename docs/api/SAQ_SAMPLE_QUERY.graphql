@@ -1,0 +1,45 @@
+query GetSAQProduct($skus: [String]){
+    products(skus: $skus) {
+        __typename
+        id
+        sku
+        name
+        description
+        shortDescription
+        url
+    
+
+    images(roles: []) {
+        url
+        label
+        roles
+    }
+
+    attributes(roles: []){
+        name
+        label
+        value
+        roles
+    }
+
+    ... on SimpleProductView {
+        price{
+            final{
+                amount{
+                    value
+                    currency
+                }
+            }
+            regular{
+                amount{
+                    value
+                    currency
+                }
+            }
+        }
+    }
+}
+
+}
+
+
