@@ -1,0 +1,42 @@
+
+query GetSAQProductDetails {
+  products(skus: ["11582907"]) {
+    id
+    sku
+    name
+    description
+    shortDescription
+    url
+    inStock
+
+    images(roles: []) {
+      url
+      label
+      roles
+    }
+
+    attributes(roles: []) {
+      name
+      label
+      value
+    }
+
+    ... on SimpleProductView {
+      price {
+        regular {
+          amount {
+            value
+            currency
+          }
+        }
+        final {
+          amount {
+            value
+            currency
+          }
+        }
+      }
+    }
+  }
+}
+

@@ -1,0 +1,522 @@
+{
+  "data": {
+    "products": [
+      {
+        "id": "MTE1ODI5MDcAZnIAMmNlMjQ1NzEtOWRiOS00Nzg2LTg0YTktNWYxMjkyNTdjY2JiAG1haW5fd2Vic2l0ZV9zdG9yZQBiYXNl",
+        "sku": "11582907",
+        "name": "Jack Daniel's Old No 7",
+        "description": "",
+        "shortDescription": "",
+        "url": "https://www.saq.com/fr/11582907",
+        "inStock": false,
+        "images": [
+          {
+            "url": "https://www.saq.com/media/catalog/product/1/1/11582907-1_1580623543.png",
+            "label": "",
+            "roles": [
+              "image",
+              "small_image",
+              "thumbnail"
+            ]
+          }
+        ],
+        "attributes": [
+          {
+            "name": "appellation",
+            "label": "Appellation d'origine",
+            "value": ""
+          },
+          {
+            "name": "arg_mkg_court_date_debut",
+            "label": "Texte marketing - date début",
+            "value": ""
+          },
+          {
+            "name": "arg_mkg_court_date_fin",
+            "label": "Texte marketing - date fin",
+            "value": ""
+          },
+          {
+            "name": "argumentaire_vente_externe",
+            "label": "Argumentaire long",
+            "value": "<p>Fondée en 1866, la distillerie Jack Daniel est encore aujourd'hui présente dans la petite ville de 360 habitants de Lynchburg, au Tennessee. Située dans un  « dry county » où la vente d'alcool est interdite, elle exporte aujourd'hui aux quatre coins du globe le célèbre whiskey produit à  partir de l'eau de source locale et filtré sur charbon. </p>\n <p> La cuvée classique nommée  « Old No.7 » qui a fait la réputation de la maison, évoque la vanille, le maïs, le caramel, la banane, et le caramel anglais. Un whiskey accessible, d'une rondeur étonnante qui en fait un incontournable du bar. À  déguster au coin du feu ou à  servir en cocktail.</p>"
+          },
+          {
+            "name": "aromate",
+            "label": "Saveur",
+            "value": ""
+          },
+          {
+            "name": "availability_front",
+            "label": "Availability",
+            "value": [
+              "Indisponible",
+              "Produits qui ne sont pas disponibles"
+            ]
+          },
+          {
+            "name": "available_date_time",
+            "label": "Date de début d'affichage du bouton d'achat",
+            "value": "2070-01-01 05:00:00"
+          },
+          {
+            "name": "catalog_type",
+            "label": "Catalog type",
+            "value": "1"
+          },
+          {
+            "name": "cepage",
+            "label": "Cépage",
+            "value": ""
+          },
+          {
+            "name": "cepage_text",
+            "label": "Cépage",
+            "value": ""
+          },
+          {
+            "name": "consigne",
+            "label": "Code consigne",
+            "value": ""
+          },
+          {
+            "name": "couleur",
+            "label": "Couleur",
+            "value": "Ambré(e)"
+          },
+          {
+            "name": "courrier_vinicole_date_debut",
+            "label": "Lottery (Courrier vinicole) - Start date",
+            "value": ""
+          },
+          {
+            "name": "courrier_vinicole_date_fin",
+            "label": "Lottery (Courrier vinicole) - End date",
+            "value": ""
+          },
+          {
+            "name": "cup",
+            "label": "Code CUP",
+            "value": "{'2011-06-21':'00082184080900'}"
+          },
+          {
+            "name": "date_debut_consigne",
+            "label": "Date début consigne",
+            "value": ""
+          },
+          {
+            "name": "date_fin_consigne",
+            "label": "Date fin consigne",
+            "value": ""
+          },
+          {
+            "name": "designation_reglementee",
+            "label": "Désignation réglementée",
+            "value": ""
+          },
+          {
+            "name": "display_end_date_time",
+            "label": "Date de fin d'affichade du produit",
+            "value": "2070-12-31 05:00:00"
+          },
+          {
+            "name": "display_start_date_time",
+            "label": "Date de début d'affichade du produit",
+            "value": "2015-09-28 05:00:00"
+          },
+          {
+            "name": "disponibilite_date_debut",
+            "label": "Date début Disponibilité en succursale",
+            "value": "2070-01-01 05:00:00"
+          },
+          {
+            "name": "disponibilite_date_fin",
+            "label": "Date fin Disponibilité en succursale",
+            "value": "2070-12-31 05:00:00"
+          },
+          {
+            "name": "famille_accords",
+            "label": "Famille d'accord",
+            "value": "106"
+          },
+          {
+            "name": "format_contenant_ml",
+            "label": "Format",
+            "value": "1140"
+          },
+          {
+            "name": "gamme_marketing",
+            "label": "Gamme de produit",
+            "value": ""
+          },
+          {
+            "name": "gamme_marketing_date_debut",
+            "label": "Marketing brand - start date",
+            "value": ""
+          },
+          {
+            "name": "gamme_marketing_date_fin",
+            "label": "Marketing brand - end date",
+            "value": ""
+          },
+          {
+            "name": "id_liquide_gip",
+            "label": "ID liquide GIP",
+            "value": "205"
+          },
+          {
+            "name": "identite_produit",
+            "label": "Identité produit",
+            "value": "Whiskey américain"
+          },
+          {
+            "name": "in_stock_in_store",
+            "label": "Disponible en succursale",
+            "value": "1"
+          },
+          {
+            "name": "indicateur_produit_ca",
+            "label": "Logo Produit Canada",
+            "value": ""
+          },
+          {
+            "name": "is_salable",
+            "label": "null",
+            "value": "0"
+          },
+          {
+            "name": "last_order_date_time",
+            "label": "Date de fin d'affichage du bouton d'achat",
+            "value": "2070-12-31 05:00:00"
+          },
+          {
+            "name": "latest_offers",
+            "label": "Rabais et points bonis",
+            "value": ""
+          },
+          {
+            "name": "lien_producteur",
+            "label": "Lien producteur",
+            "value": "P0000007041384"
+          },
+          {
+            "name": "millesime_produit",
+            "label": "Millésime",
+            "value": ""
+          },
+          {
+            "name": "nb_contenant_par_emballage",
+            "label": "Nb contenants",
+            "value": ""
+          },
+          {
+            "name": "nom_agent_promo",
+            "label": "Agent promotionnel",
+            "value": "Vins et spiritueux Breakthru Canada inc."
+          },
+          {
+            "name": "nom_producteur",
+            "label": "Producteur",
+            "value": "Jack Daniel Distillery"
+          },
+          {
+            "name": "origine_qc",
+            "label": "Produit du Québec",
+            "value": ""
+          },
+          {
+            "name": "particularite",
+            "label": "Particularité",
+            "value": ""
+          },
+          {
+            "name": "pastille_gout",
+            "label": "Pastille de goût",
+            "value": "Mi-corsé et boisé"
+          },
+          {
+            "name": "pastille_gout_url",
+            "label": "null",
+            "value": "https://www.saq.com/media/wysiwyg/product_tags/pastille_gout/smb_fr.png"
+          },
+          {
+            "name": "pays_origine",
+            "label": "Pays",
+            "value": "États-Unis"
+          },
+          {
+            "name": "placeholder",
+            "label": "null",
+            "value": "https://www.saq.com/media/wysiwyg/placeholder/category/05.png"
+          },
+          {
+            "name": "portrait_acidite",
+            "label": "Acidité",
+            "value": ""
+          },
+          {
+            "name": "portrait_amertume",
+            "label": "Amertume",
+            "value": ""
+          },
+          {
+            "name": "portrait_arome",
+            "label": "Arômes",
+            "value": ""
+          },
+          {
+            "name": "portrait_bois",
+            "label": "Bois",
+            "value": ""
+          },
+          {
+            "name": "portrait_bouche",
+            "label": "Bouche",
+            "value": ""
+          },
+          {
+            "name": "portrait_bulle",
+            "label": "Bulles",
+            "value": ""
+          },
+          {
+            "name": "portrait_corps",
+            "label": "Corps",
+            "value": ""
+          },
+          {
+            "name": "portrait_indice_ibu",
+            "label": "Indice IBU",
+            "value": ""
+          },
+          {
+            "name": "portrait_intensite_alcool",
+            "label": "Intensité alcool",
+            "value": ""
+          },
+          {
+            "name": "portrait_millesime_deguste",
+            "label": "Millésime dégusté",
+            "value": ""
+          },
+          {
+            "name": "portrait_mousse",
+            "label": "Mousse",
+            "value": ""
+          },
+          {
+            "name": "portrait_particularite_service",
+            "label": "Particularité service",
+            "value": ""
+          },
+          {
+            "name": "portrait_pot_garde_debut",
+            "label": "Potentiel de garde début",
+            "value": ""
+          },
+          {
+            "name": "portrait_pot_garde_fin",
+            "label": "Potentiel de garde fin",
+            "value": ""
+          },
+          {
+            "name": "portrait_potentiel_de_garde",
+            "label": "Potentiel de garde",
+            "value": ""
+          },
+          {
+            "name": "portrait_sucre",
+            "label": "Sucrosité",
+            "value": ""
+          },
+          {
+            "name": "portrait_temp_service_a",
+            "label": "Température service A",
+            "value": ""
+          },
+          {
+            "name": "portrait_temp_service_de",
+            "label": "Température service DE",
+            "value": ""
+          },
+          {
+            "name": "pourcentage_alcool_par_volume",
+            "label": "Degré d'alcool",
+            "value": "40.000000"
+          },
+          {
+            "name": "product_type",
+            "label": "null",
+            "value": "simple"
+          },
+          {
+            "name": "product_weight",
+            "label": "Product Weight (for sort order)",
+            "value": "558837477"
+          },
+          {
+            "name": "publications",
+            "label": "Cote expert",
+            "value": ""
+          },
+          {
+            "name": "qty_limite_date_debut",
+            "label": "Limite d'achat en ligne début",
+            "value": ""
+          },
+          {
+            "name": "qty_limite_date_fin",
+            "label": "Limite d'achat en ligne fin",
+            "value": ""
+          },
+          {
+            "name": "qualite",
+            "label": "Classification",
+            "value": ""
+          },
+          {
+            "name": "quantite_limite_en_ligne",
+            "label": "Limite d'achat par client",
+            "value": ""
+          },
+          {
+            "name": "recette_vedette",
+            "label": "Recette vedette",
+            "value": ""
+          },
+          {
+            "name": "recette_vedette_date_debut",
+            "label": "Recette vedette début",
+            "value": ""
+          },
+          {
+            "name": "recette_vedette_date_fin",
+            "label": "Recette vedette fin",
+            "value": ""
+          },
+          {
+            "name": "region_origine",
+            "label": "Région",
+            "value": "Tennessee"
+          },
+          {
+            "name": "related_cocktails",
+            "label": "Related Cocktails",
+            "value": ""
+          },
+          {
+            "name": "representational_fee",
+            "label": "Representational fee",
+            "value": "0.000000"
+          },
+          {
+            "name": "reviews_average_rating",
+            "label": "Note moyenne",
+            "value": "94"
+          },
+          {
+            "name": "reviews_count_rating",
+            "label": "Nombre de notes",
+            "value": "28"
+          },
+          {
+            "name": "reviews_rating",
+            "label": "Note des clients",
+            "value": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          {
+            "name": "sanitized_name",
+            "label": "Sanitized Name",
+            "value": "Jack Daniel's Old No 7"
+          },
+          {
+            "name": "sous_region_origine_1",
+            "label": "Sous-région",
+            "value": ""
+          },
+          {
+            "name": "statut_produit",
+            "label": "Statut produit",
+            "value": "En écoulement"
+          },
+          {
+            "name": "store_availability_list",
+            "label": "Disponibilité à ma succursale préférée",
+            "value": [
+              "23306",
+              "23315",
+              "23316",
+              "23317",
+              "23318",
+              "23326",
+              "23364",
+              "23451",
+              "33588",
+              "33623",
+              "33868"
+            ]
+          },
+          {
+            "name": "taux_sucre",
+            "label": "Taux de sucre",
+            "value": ""
+          },
+          {
+            "name": "taux_sucre_filter",
+            "label": "Taux de sucre",
+            "value": ""
+          },
+          {
+            "name": "type_bouchon",
+            "label": "Type de bouchon",
+            "value": "Capsule à vis"
+          },
+          {
+            "name": "type_contenant",
+            "label": "Type de contenant",
+            "value": "Verre"
+          },
+          {
+            "name": "type_listing",
+            "label": "Type listing",
+            "value": "Courant achat continu"
+          },
+          {
+            "name": "type_spiritueux",
+            "label": "Type de spiritueux",
+            "value": "Spiritueux fin"
+          },
+          {
+            "name": "valeur_consigne",
+            "label": "Valeur consigne",
+            "value": ""
+          },
+          {
+            "name": "web_exclusive_price",
+            "label": "null",
+            "value": ""
+          }
+        ],
+        "price": {
+          "regular": {
+            "amount": {
+              "value": 55.0,
+              "currency": "CAD"
+            }
+          },
+          "final": {
+            "amount": {
+              "value": 55.0,
+              "currency": "CAD"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
