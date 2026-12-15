@@ -1,0 +1,54 @@
+# Adobe Catalog Service / Live Search query templates.
+# Verify argument types and filter attributes in Apollo Explorer before use.
+query GenericSearch($phrase: String!, $pageSize: Int!, $currentPage: Int!) {
+  productSearch(phrase: $phrase, page_size: $pageSize, current_page: $currentPage) {
+    total_count
+    page_info { current_page page_size total_pages }
+    items {
+      productView {
+        id
+        sku
+        name
+        description
+        shortDescription
+        url
+        inStock
+        images(roles: []) { url label roles }
+        attributes(roles: []) { name label value }
+        ... on SimpleProductView {
+          price {
+            regular { amount { value currency } }
+            final { amount { value currency } }
+          }
+        }
+      }
+    }
+  }
+}
+
+# Candidate filter input type: verify against the SAQ endpoint schema.
+query FilteredSearch($phrase: String!, $pageSize: Int!, $currentPage: Int!, $filters: [SearchClauseInput!]) {
+  productSearch(phrase: $phrase, page_size: $pageSize, current_page: $currentPage, filter: $filters) {
+    total_count
+    page_info { current_page page_size total_pages }
+    items {
+      productView {
+        id
+        sku
+        name
+        description
+        shortDescription
+        url
+        inStock
+        images(roles: []) { url label roles }
+        attributes(roles: []) { name label value }
+        ... on SimpleProductView {
+          price {
+            regular { amount { value currency } }
+            final { amount { value currency } }
+          }
+        }
+      }
+    }
+  }
+}

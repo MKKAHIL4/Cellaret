@@ -1,0 +1,175 @@
+{
+  "notes": "Copy only the variables object for one scenario into Postman. Filter attribute names, indexed values, range semantics and empty phrase support require live schema validation. COUNTRY_ATTRIBUTE and TYPE_ATTRIBUTE are placeholders; replace before execution.",
+  "scenarios": [
+    {
+      "name": "Whisky",
+      "operationName": "GenericSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1
+      }
+    },
+    {
+      "name": "Vodka",
+      "operationName": "GenericSearch",
+      "variables": {
+        "phrase": "vodka",
+        "pageSize": 10,
+        "currentPage": 1
+      }
+    },
+    {
+      "name": "Brand",
+      "operationName": "GenericSearch",
+      "variables": {
+        "phrase": "Jack Daniel",
+        "pageSize": 10,
+        "currentPage": 1
+      }
+    },
+    {
+      "name": "Maximum price",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "price",
+            "range": {
+              "to": 40
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Minimum price",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "price",
+            "range": {
+              "from": 50
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Price range",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "price",
+            "range": {
+              "from": 25,
+              "to": 50
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Country only",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "COUNTRY_ATTRIBUTE",
+            "eq": "Canada"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type only",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "TYPE_ATTRIBUTE",
+            "eq": "Vodka"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Combined country and price",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "COUNTRY_ATTRIBUTE",
+            "eq": "Canada"
+          },
+          {
+            "attribute": "price",
+            "range": {
+              "to": 40
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Combined country and range",
+      "operationName": "FilteredSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 10,
+        "currentPage": 1,
+        "filters": [
+          {
+            "attribute": "COUNTRY_ATTRIBUTE",
+            "eq": "Canada"
+          },
+          {
+            "attribute": "price",
+            "range": {
+              "from": 30,
+              "to": 60
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pagination",
+      "operationName": "GenericSearch",
+      "variables": {
+        "phrase": "whisky",
+        "pageSize": 20,
+        "currentPage": 2
+      }
+    },
+    {
+      "name": "No results",
+      "operationName": "GenericSearch",
+      "variables": {
+        "phrase": "zzzz-no-match-987654",
+        "pageSize": 10,
+        "currentPage": 1
+      }
+    }
+  ]
+}
