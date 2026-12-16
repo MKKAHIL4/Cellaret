@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% trans "Products Catalog" %} | Cellaret{% endblock %}
+
+{% block toolbar %}{% include "toolbar.html" %}{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero__inner">
+        <div class="hero__text">
+            <h1>{% trans "Welcome to Cellaret %}</h1>
+            <p>{% trans "Discover wines full of character, from familiar favourites to new finds. Explore the Cellaret collection and find the perfect bottle for your next meal, celebration, or quiet evening." %}</p>
+        </div>
+        <img class="hero__bottles" src="{% static 'images/hero-bottles.svg' %}" alt="" width="420" height="206">
+    </div>
+</section>
+
+<section class="catalog" aria-labelledby="catalog-title">
+    <div class="catalog__inner">
+        <h2 id="catalog-title" class="catalog__title">{% trans "Products Catalog %}</h2>
+
+        <p class="visually-hidden" role="status" aria-live="polite" data-catalog-status></p>
+
+        <div class="product-grid" data-product-grid>
+            {% for product in products %}
+                {% include "components/product_card.html" %}
+            {% endfor %}
+        </div>
+
+        <p class="catalog__empty" data-catlog-empty{% if products %} hidden{% endif %}>
+            {% trans "No bottles match your search. Try fewer words or clear the filters." %}
+        </p>
+    </div>
+</section>
+{% endblock %}

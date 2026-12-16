@@ -1,0 +1,24 @@
+{% load i18n %}
+<footer class="footer">
+    <div class="footer__inner">
+        <div class="footer__brand">
+            <a class="footer__logo" href="{% url 'home' %}" aria-label="Cellaret">Cellaret</a>
+            <span class="footer__copy">&copy; {% now "Y" %}</span>
+        </div>
+
+        {# Items come from /api/nav-items/?location=footer (4 items) #}
+        <nav class="footer__nav" aria-label="{% trans 'Footer' %}">
+            <ul class="footer__list">
+                {% for item in footer_items %}
+                <li><a class="footer__link{% if request.path == item.url %} is-active{% endif %}" href="{{ item.url }}">{{ item.label }}</a></li>
+                {% endfor %}
+                <li>
+                    <a class="footer__link footer__link--educ" href="https://www.educalcool.qc.ca/" target="_blank" rel="noopener">
+                        Éduc<svg viewBox="0 0 16 12" width="14" height="11" aria-hidden="true"><path d="M0 0h16L8 0 0Z" fill="currentColor"/></svg>alcool
+                        <span class="visually-hidden">({% trans "opens in a new tab" %})</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</footer>
