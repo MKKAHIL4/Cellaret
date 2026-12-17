@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cellaret | Home</title>
+</head>
+<body>
+
+    <h1>Welcome to Cellaret!</h1>
+
+    <p>Your personal beverage collection manager.</p>
+
+    {% if user.is_authenticated %}
+        <h2>Hello, {{ user.username }}!</h2>
+        <p>You are successfully logged in.</p>
+
+        <form method="POST" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit">Log Out</button>
+        </form>
+    {% else %}
+        <p>
+            <a href="{% url 'login' %}">Log In</a>
+            |
+            <a href="{% url 'register' %}">Register</a>
+        </p>
+    {% endif %}
+
+</body>
+</html>
