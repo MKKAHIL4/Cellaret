@@ -1,0 +1,19 @@
+{% extentends "base.html" %}
+{% load i18n %}
+
+{% block title %}{{ page.label }} | Cellaret{% endblock %}
+{% block meta_description %}{{ page.description }}{% endblock %}
+
+{# Every SAQ-catalog page gets the same toolbar + search; submitting it opens the catalog #}
+{% block toolbar %}{% include "toolbar.html" %}{% endblock %}
+
+{% block content %}
+<section class="page">
+    <div class="page__inner">
+        <h1 class="page__title">{{ page.label }}</h1>
+        <p class="page__">{{ page.description }}</p>
+        <p class="page__note">{% trans "This section is coming soon." %}</p>
+        <a class="btn" href="{% url 'home' %}">{% trans "Browse the catalog" %}</a>
+    </div>
+</section>
+{% endblock %}

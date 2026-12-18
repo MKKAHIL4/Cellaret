@@ -1,0 +1,25 @@
+{% load i18n %}
+<header class="navbar">
+    <div class="navbar__inner">
+        <a class="navbar__logo" href="{% url 'home' %}" aria-label="Cellaret">Cellaret</a>
+
+        <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-nav-toggle>
+            <span class="navbar__bars" aria-hidden="true"></span>
+            <span>{% trans "Menu" %}</span>
+        </button>
+
+        {# Items come from /api/nav-items/?location=nav (10 items) #}
+        <nav class="navbar__menu" id="site-menu" aria-label="{% trans 'Main' %}">
+            <ul class="navbar__list navbar__list--left">
+                {% for item in nav_left %}
+                <li><a class="navbar__link{% if request.path == item.url %} is-active{% endif %}" href="{{ item.url }}"{% if request.path == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+                {% endfor %}
+            </ul>
+            <ul class="navbar__list navbar__list--right">
+                {% for item in nav_right %}
+                <li><a class="{% if item.is_button %}btn{% else %}navbar__link{% endif %}{% if request.path == item.url %} is-active{% endif %}" href="{{ item.url }}"{% if request.path == item.url %} aria-current="page"{% endif %}>{{item.label }}</a></li>
+                {% endfor %}
+            </ul>
+        </nav>
+    </div>
+</header>

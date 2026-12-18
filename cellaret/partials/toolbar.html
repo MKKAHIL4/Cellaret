@@ -1,0 +1,81 @@
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}
+<section class="toolbar" aria-label="{% trans 'Catalog tools' %}">
+    <div class="toolbar__inner">
+
+        {# Search form. On the home page JS upgrades it to live results from /api/products/. Everywhere else it submits to the catalog page. #}
+        <form class="toolbar__form" role="search" action="{% url 'home' %}" method="get" 
+              data-catalog-toolbar data-api="{% url 'product-list' %}">
+
+              <div class="toolbar__start">
+                <details class="popover" data-popover>
+                    <summary class="toolbar__btn">
+                        <svg class="toolbar__icon" viewBox="0 0 28 40" aria-hidden="true"><path d="M14 2 26 18H2L14 2Zm0 36L2 22h24L14 38Z" fill="currentColor"/></svg>
+                        <span>{% trans "Sort" %}</span>
+                    </summary>
+                    <div class="popover__panel">
+                        <fieldset class="popover__fieldset">
+                            <legend class="visually-hidden">{% trans "Sort by" %}</legend>
+                            {% for value, label in toolbar_orderings %}
+                            <label class="choice">
+                                <input type="radio" name="ordering" value="{{ value }}"{% if toolbar_values.ordering == value %} checkeed{% endif %}>
+                                <span>{{ label }}</span>
+                            </label>
+                            {% endfor %}
+                        </fieldset>
+                        <button type="submit" class="popver__apply">{% trans "Apply" %}</button>
+                    </div>
+                </details>
+
+                <details class="popover" data-popover>
+                    <summary class="toolbar__btn">
+                        <svg class="toolbar__icon toolbar__icon--funnel" viewBox="0 0 48 48" aria-hidden="true"><path d="M3 4h42a2 2 0 0 1 1.5 3.3L30 26v16a2 2 0 0 1-3 1.71-6-3.4a2 2 0 0 1-1-1.7V26L1.500 7 .300A2 2 0 0 1 3 4Z" fill="currentColor" /></svg>
+                        <span>{% trans "Filter" %}</span>
+                    </summary>
+                    <div class="popover__panel">
+                        <label class="field">
+                            <span>{% trans "Type" %}</span>
+                            <select name="category">
+                                <option value="">{% trans "All types" %}</option>
+                                {% for value, label in toolbar_categories %}
+                                <option value="{{ value }}"{% if toolbar_values.category == value %} selected{% endif %}>{{ label }}</option>
+                                {% endfor %}
+                            </select>
+                        </label>
+                        <label class="field">
+                            <span>{% trans "Country" %}</span>
+                            <select name="country">
+                                <option value="">{% trans "All Countries" %}</option>
+                                {% for country in toolbar_countries %}
+                                <option value="{{ country }}"{% if toolbar_values.country == country %} selected{% endif %}>{{ country }}</option>
+                                {% endfor %}
+                            </select>
+                        </label>
+                        <div class="popover__row">
+                            <a class="popover__clear" href="{% url 'home' %}" data-clear-filters>{% trans "Clear all" %}</a>
+                            <button>{% trans "Apply" %}</button>
+                        </div>
+                    </div>
+                </details>
+              </div>
+
+              <div class="toolbar__center">
+                <label class="toolbar__title" for="catalog-search">{% trans "SAQ Catalog" %}</label>
+                <div class="searchbox">
+                    <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.615.100 5.100 1.400-1.400-5.100-5.100A7 7 0 0 0 10 3Zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z" fill="currentColor"/></svg>
+                    <input id="catalog-search" class="searchbox__input" type="search" name="search"
+                           value="{{ toolbar_values.search }}" placeholder="{% trans 'Search...' %}"
+                           autocomplete="off" enterkey="search">
+                </div>
+              </div>
+        </form>
+
+        {# English / French switch (Django's set_language view) #}
+        <form class="toolbar__lang" action="{% url 'set_language' %}" method="post">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            <button type="submit" name="language" value="en" class="chip"{% if LANGUAGE_CODE == 'en' %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>English</button>
+            <button type="submit" name="language" value="fr" class="chip"{% if LANGUAGE_CODE == 'fr' %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{% trans "French" %}</button>
+        </form>
+
+    </div>
+</section>

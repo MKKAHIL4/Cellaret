@@ -1,0 +1,8 @@
+{# Expects `product` (a ProductSerializer item). Keep markup in sync with renderCard() in static/js/main.js #}
+<article class="product-card">
+    <h3 class="product-card__title">{{ product.name }}</h3>
+    <div class="product-card__media">
+        <img src="{{ product.image_url }}" alt="{% blocktrans with name=product.name %}Bottle of {{ name }}" width="140" height="210" loading="lazy">
+    </div>
+    <p class="product-card__meta">{{ product.meta }}</p>
+</article>

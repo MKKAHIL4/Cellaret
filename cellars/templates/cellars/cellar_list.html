@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cellars | Cellaret</title>
+</head>
+<body>
+
+    <h1>My Cellars</h1>
+
+    <p>Welcome, {{ request.user.username }}!</p>
+
+    {% if cellars %}
+        <ul>
+            {% for cellar in cellars %}
+                <li>
+                    <strong>{{ cellar.name }}</strong>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>You have not created any cellars yet.</p>
+    {% endif %}
+
+    <p><a href="/">Back to Home</a></p>
+
+</body>
+</html>
