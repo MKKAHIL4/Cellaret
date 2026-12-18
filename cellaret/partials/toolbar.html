@@ -17,12 +17,12 @@
                             <legend class="visually-hidden">{% trans "Sort by" %}</legend>
                             {% for value, label in toolbar_orderings %}
                             <label class="choice">
-                                <input type="radio" name="ordering" value="{{ value }}"{% if toolbar_values.ordering == value %} checkeed{% endif %}>
+                                <input type="radio" name="ordering" value="{{ value }}"{% if toolbar_values.ordering == value %} checked{% endif %}>
                                 <span>{{ label }}</span>
                             </label>
                             {% endfor %}
                         </fieldset>
-                        <button type="submit" class="popver__apply">{% trans "Apply" %}</button>
+                        <button type="submit" class="popover__apply">{% trans "Apply" %}</button>
                     </div>
                 </details>
 
@@ -52,7 +52,7 @@
                         </label>
                         <div class="popover__row">
                             <a class="popover__clear" href="{% url 'home' %}" data-clear-filters>{% trans "Clear all" %}</a>
-                            <button>{% trans "Apply" %}</button>
+                            <button type="submit">{% trans "Apply" %}</button>
                         </div>
                     </div>
                 </details>
@@ -64,7 +64,7 @@
                     <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 1 0 4.2 12.615.100 5.100 1.400-1.400-5.100-5.100A7 7 0 0 0 10 3Zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z" fill="currentColor"/></svg>
                     <input id="catalog-search" class="searchbox__input" type="search" name="search"
                            value="{{ toolbar_values.search }}" placeholder="{% trans 'Search...' %}"
-                           autocomplete="off" enterkey="search">
+                           autocomplete="off" enterkeyhint="search">
                 </div>
               </div>
         </form>
