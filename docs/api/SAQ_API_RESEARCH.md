@@ -91,7 +91,7 @@ must be verified against the actual SAQ API response.
 SAQ product information will be mapped to the corresponding fields in Cellaret's Product entity.
 
 The initial mapping is:
-| SAq Information | Cellaret Field |
+| SAQ Information | Cellaret Field |
 |---|---|
 | `id` | `saq_id` |
 | `sku` | `sku` |

@@ -2,6 +2,7 @@
 from django.shortcuts import render, redirect
 
 from .forms import RegistrationForm
+from catalog.models import Beverage
 
 
 def register(request):
@@ -17,5 +18,8 @@ def register(request):
     return render(request, "accounts/register.html", {"form": form})
 
 def home(request):
-    return render(request, "accounts/home.html")
+    products = Beverage.objects.all()
+    return render(request, "home.html", {
+        "products": products,
+    })
 
