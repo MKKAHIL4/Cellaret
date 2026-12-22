@@ -4,173 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta content="Cellaret - discover, collect and care for the bottles you love." name="description">
-    <title>Cellaret - A meeting of Two Worlds</title>
+    <title>Cellaret | Home</title>
 </head>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Italianno&amp;display=swap" rel="stylesheet"/>
-
-    <style>
-        :root {
-            --midnight:var(--midnight)#901a2b;
-            --navy:#102c49;
-            --blue:#244b70;
-            --powder:#b9cddd;
-            --rose:#c98f91;
-            --rose-light:#ead0ca;
-            --gold:#c8a66a;
-            --cream:#f4eee3;
-            --paper:#fbf8f1;
-            --sage:#78816c;
-            --ink:#182c40;
-            --muted:#77766f;
-            --line:rgba(200, 166, 106,.35);
-            --serif:'Cormorant Garamond',Georgia,serif;
-            --sans:'DM Sans',Arial,sans-serif;
-            --script:'Italianno',cursive;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 90px;
-        }
-
-        body{
-            margin: 0;
-            background: var(--paper);
-            color:var(--ink);
-            font-family: var(--sans);
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        button,
-        input,
-        select{
-            font: inherit;
-        }
-
-        button {
-            cursor: pointer;
-        }
-
-        .eyebrow{
-            font-size: 9px;
-            letter-spacing: .24em;
-            text-transform: uppercase;
-            color: var(--gold);
-        }
-
-        .serif {
-            font-family: var(--serif);
-        }
-
-        /* ADD YOUR CINEMATIC ENTRANCE HERE */
-        
-    </style>
 <body>
-    <header>
-        <div class="nav">
-            <button
-                aria-expanded="false"
-                aria-label="Open Navigation"
-                class="menu-btn"
-                id="menu-Btn"
-            >
 
-            </button>
-            <a aria-label="Cellaret home" href="#home" class="brand">
-                <span class="brand-seal">
-                    C
-                </span>
+    <h1>Welcome to Cellaret!</h1>
 
-                <span class="brand-type">
-                    <strong>
-                        CELLARET
-                    </strong>
-                    <small>
-                        THE ART OF DISCOVERY
-                    </small>
-                </span>
-            </a>
+    <p>Your personal beverage collection manager.</p>
 
-            <nav class="navlinks" id="navlinks">
-                <a href="#home">Home</a>
-                <a href="/catalog/">Collection</a>
-                <a href="/cellar">My Cellar</a>
-                <a href="#story">Our World</a>
-                <a href="/jornal/">Journal</a>
-                <a href="/accounts/register/">Create Account</a>
-            </nav>
-            
-            <div class="nav-actions">
-                <div aria-label="Choose language" class="language-switch">
-                    <button class="language-option active" data-language="en" type="button">
-                        EN
-                    </button>
-                    <span>
-                        /
-                    </span>
-                    <button class="language-option active" data-language="fr" type="button">
-                        FR
-                    </button>
-                </div>
+    {% if user.is_authenticated %}
+        <h2>Hello, {{ user.username }}!</h2>
+        <p>You are successfully logged in.</p>
 
-                <button
-                    class="nav-login"
-                    data-django-login="1"
-                    data-i18n="login"
-                    id="openAuth"
-                    type="button"
-                >
-                    Log in
-                </button>
+        <form method="POST" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit">Log Out</button>
+        </form>
+    {% else %}
+        <p>
+            <a href="{% url 'login' %}">Log In</a>
+            |
+            <a href="{% url 'register' %}">Register</a>
+        </p>
+    {% endif %}
 
-                <div class="user-menu" hidden="" id="userMenu">
-                    <button
-                        aria-expanded="false"
-                        class="user-menu-trigger"
-                        id="userMenuTrigger"
-                        type="button"
-                    >
-                        <span>
-                            C
-                        </span>
-                        <span id="navUserName">
-                            Member
-                        </span>
-                        v
-                    </button>
-
-                    <div class="user-menu-panel" id="userMenuPanel">
-                        <button data-go="account" data-i18n="myProfile" type="button">
-                            My Profile
-                        </button>
-
-                        <button data-i18n="signOut" id="signOutButton" type="button">
-                            Sign out
-                        </button>
-                    </div>
-                </div>
-
-                <a 
-                    class="nav-cta"
-                    data-i18n="exploreCellar"
-                    data-view-link="dashboard"
-                    href="/cellar/"
-                >
-                    Explore your cellar
-                </a>
-            </div>
-        </div>
-    </header>
 </body>
 </html>
